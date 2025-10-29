@@ -1,0 +1,41 @@
+{
+  "name": "musikusyt",
+  "version": "2.0.0",
+  "description": "Discord Musikbot zum Abspielen von YouTube-Videos mit TypeScript und OOP",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "tsc -w",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "musik",
+    "youtube",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@discord-player/extractor": "^7.1.0",
+    "@discordjs/voice": "^0.17.0",
+    "discord-player": "^7.1.0",
+    "discord-player-youtubei": "^1.3.2",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "ffmpeg-static": "^5.2.0",
+    "libsodium-wrappers": "^0.7.15",
+    "mediaplex": "^1.0.0",
+    "sodium-native": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/ffmpeg-static": "^3.0.3",
+    "@types/node": "^20.10.5",
+    "rimraf": "^5.0.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
